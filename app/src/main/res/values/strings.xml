@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">MobProg Final</string>
+    <string name="app_title">COMMENTS_</string>
+    <string name="app_subtitle">// jsonplaceholder.typicode.com/comments</string>
+    
+    <!-- List Screen -->
+    <string name="loading_comments">FETCHING DATA...</string>
+    <string name="error_loading">Failed to load comments</string>
+    <string name="retry">RETRY</string>
+    <string name="status_ready">● READY</string>
+    <string name="status_loading">● LOADING</string>
+    <string name="total_comments">%d COMMENTS</string>
+    
+    <!-- Detail Screen -->
+    <string name="detail_title">COMMENT DETAIL</string>
+    <string name="back">Back</string>
+    <string name="view_details">View Details</string>
+    
+    <!-- Labels -->
+    <string name="label_name">Name</string>
+    <string name="label_email">Email</string>
+    <string name="label_body">Comment Body</string>
+    
+    <!-- Student Info - UPDATE THESE WITH YOUR INFO -->
+    <string name="developed_by">Developed By</string>
+    <string name="student_name">Karina Fitri Aji</string>
+    <string name="student_id_label">NIM:</string>
+    <string name="student_id">2702237221</string>
+</resources>

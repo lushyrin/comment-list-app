@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Minimalist Light Theme Colors -->
+    <color name="background_dark">#FFFFFF</color>
+    <color name="card_background">#FAFAFA</color>
+    <color name="surface_elevated">#F5F5F5</color>
+    
+    <!-- Accent Colors - Minimal -->
+    <color name="accent_cyan">#1A1A1A</color>
+    <color name="accent_magenta">#666666</color>
+    <color name="accent_yellow">#999999</color>
+    
+    <!-- Text Colors -->
+    <color name="text_primary">#1A1A1A</color>
+    <color name="text_secondary">#757575</color>
+    
+    <!-- UI Elements -->
+    <color name="divider">#E0E0E0</color>
+    <color name="badge_background">#F0F0F0</color>
+    <color name="ripple">#1A000000</color>
+    
+    <!-- Status Colors -->
+    <color name="status_success">#4CAF50</color>
+    <color name="status_error">#F44336</color>
+    <color name="status_loading">#FF9800</color>
+    <color name="error_color">#F44336</color>
+    
+    <!-- Legacy/Default colors -->
+    <color name="purple_200">#1A1A1A</color>
+    <color name="purple_500">#1A1A1A</color>
+    <color name="purple_700">#000000</color>
+    <color name="teal_200">#666666</color>
+    <color name="teal_700">#333333</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>
